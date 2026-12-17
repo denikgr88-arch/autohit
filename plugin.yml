@@ -1,0 +1,7 @@
+name: AutoHit
+version: 1.0
+main: com.example.autohit.AutoHit
+api-version: "1.21"
+commands:
+  autohit:
+    description: Увімкнути/вимкнути автоудар
